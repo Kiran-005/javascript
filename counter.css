@@ -1,0 +1,31 @@
+#h1{
+    color: rgb(97, 161, 214);
+    font-size: 100px;
+    text-align: center;
+
+}
+#buttons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    color: white;
+    
+
+
+}
+.button{
+    background-color: rgb(209, 199, 221);
+    border: solid 2px black;
+    padding: 10px;
+}
+.button:hover{
+    background-color: black;
+    border: solid 2px black;
+    padding: 10px;
+    color: white;
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}

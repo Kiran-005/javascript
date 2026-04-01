@@ -1,0 +1,31 @@
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor:pointer;
+    text-align: center;
+
+}
+#buton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    cursor: pointer;
+}
+#box{
+    display: block;
+    position: absolute;
+    top : 20%;
+    font-size: large;
+
+}
+#buttton2{
+    display: block;
+    position: absolute;
+    bottom:30%;
+
+}
